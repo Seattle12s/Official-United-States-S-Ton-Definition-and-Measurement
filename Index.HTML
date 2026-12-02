@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How much is a Shit Ton? | Office of Unofficial Measures</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0f172a;--text:#334155;--muted:#475569;--line:#cbd5e1;--soft:#e2e8f0;--bg:#f8fafc;--accent:#1e40af;--accent-d:#1e3a8a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+  a{color:inherit;text-decoration:none}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  .wrap{max-width:1152px;margin:0 auto;padding:0 20px}
+  .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.16em}
+  .eyebrow{color:var(--accent)}
+  header{border-bottom:1px solid var(--line);background:#fff;position:relative}
+  .hbar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .brand{display:flex;align-items:center;gap:12px;color:var(--ink)}
+  .mark{width:44px;height:44px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:20px}
+  .brand b{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.14em}
+  .brand span.sub{display:block;font-size:12px;color:var(--muted)}
+  nav{display:none;gap:28px;align-items:center;font-size:14px;font-weight:600}
+  nav a:hover{color:var(--accent)}
+  nav a.cta{background:var(--ink);color:#fff;padding:8px 16px;border:1px solid var(--ink)}
+  nav a.cta:hover{background:#334155;color:#fff}
+  #menuBtn{border:1px solid #94a3b8;background:#fff;padding:8px 12px;font:600 14px 'Inter',sans-serif;color:var(--ink);cursor:pointer}
+  nav.open{display:flex;flex-direction:column;align-items:flex-start;gap:16px;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);padding:16px 20px;z-index:5}
+  @media(min-width:768px){nav{display:flex}#menuBtn{display:none}}
+  .hero{background:var(--bg);border-bottom:1px solid var(--line)}
+  .hero .grid{display:grid;gap:40px;padding:56px 0}
+  @media(min-width:768px){.hero .grid{grid-template-columns:1.15fr .85fr;align-items:center;padding:80px 0}}
+  h1{font-size:44px;line-height:1.04;letter-spacing:-.025em;color:#020617;font-weight:700;margin-top:20px}
+  @media(min-width:768px){h1{font-size:60px}}
+  h1 em{font-style:normal;color:var(--accent)}
+  .lede{margin-top:24px;font-size:18px;line-height:1.75;max-width:640px}
+  .btns{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
+  .btn{font:700 14px 'Inter',sans-serif;padding:12px 20px;cursor:pointer;border:1px solid var(--accent);background:var(--accent);color:#fff}
+  .btn:hover{background:var(--accent-d)}
+  .btn.alt{background:#fff;color:var(--ink);border-color:#94a3b8}
+  .btn.alt:hover{background:#f1f5f9}
+  .fig{border:1px solid var(--line);background:#fff;padding:20px}
+  .fig svg{display:block;width:100%;height:auto;margin-top:18px}
+  .fig p.cap{margin-top:12px;border-top:1px solid var(--soft);padding-top:12px;font-size:12px;color:var(--muted)}
+  section.block{padding:64px 0}
+  .split{display:grid;gap:40px}
+  @media(min-width:768px){.split{grid-template-columns:.8fr 1.2fr}.split.even{grid-template-columns:1fr 1fr}}
+  h2{font-size:30px;line-height:1.15;letter-spacing:-.02em;color:#020617;font-weight:700;margin-top:16px}
+  .def{font-size:18px;line-height:1.75;max-width:720px}
+  .def strong{color:#020617}
+  dl{margin-top:28px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  dl div{display:flex;flex-direction:column;gap:4px;padding:16px 0;border-bottom:1px solid var(--soft)}
+  dl div:last-child{border-bottom:0}
+  dt{font-weight:600;color:var(--ink)}
+  dd.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+  @media(min-width:640px){dl div{flex-direction:row;justify-content:space-between}}
+  .fine{margin-top:20px;font-size:14px;color:var(--muted);line-height:1.7;max-width:720px}
+  .band{background:var(--bg);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .lead{margin-top:16px;max-width:380px;line-height:1.75}
+  .tabs{display:inline-flex;max-width:100%;border:1px solid #94a3b8}
+  .tabs button{font:700 13px 'Inter',sans-serif;padding:10px 16px;background:#fff;color:var(--text);border:0;border-left:1px solid #94a3b8;cursor:pointer}
+  .tabs button:first-child{border-left:0}
+  .tabs button:hover{background:#f1f5f9}
+  .tabs button[aria-selected="true"]{background:var(--ink);color:#fff}
+  .panel{margin-top:24px;background:#fff;border-left:4px solid var(--accent);padding:24px}
+  .panel .label{color:var(--muted)}
+  .panel .val{margin-top:12px;font-size:30px;font-weight:700;letter-spacing:-.02em;color:#020617}
+  .panel p.txt{margin-top:12px;max-width:560px;line-height:1.75}
+  ol{list-style:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  ol li{display:flex;gap:20px;padding:20px 0;border-bottom:1px solid var(--soft)}
+  ol li:last-child{border-bottom:0}
+  ol .n{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px;font-weight:700;color:var(--accent)}
+  ol h3{font-size:16px;color:#020617}
+  ol p{margin-top:4px;font-size:14px;color:var(--muted);line-height:1.7}
+  .note{background:var(--ink);color:#e2e8f0}
+  .note .in{display:flex;flex-direction:column;gap:20px;padding:48px 20px}
+  @media(min-width:768px){.note .in{flex-direction:row;align-items:center;justify-content:space-between}}
+  .note .label{color:#bfdbfe}
+  .note h2{color:#fff;font-size:24px;margin-top:12px}
+  .note p{margin-top:12px;max-width:640px;line-height:1.75;color:#cbd5e1}
+  .note a{flex-shrink:0;border:1px solid #94a3b8;padding:12px 20px;font-size:14px;font-weight:700;color:#fff;align-self:flex-start}
+  .note a:hover{background:#1e293b}
+  footer{border-top:1px solid var(--line)}
+  footer .in{display:flex;flex-direction:column;gap:12px;padding:24px 20px;font-size:12px;color:var(--muted)}
+  footer b{color:#1e293b}
+  @media(min-width:640px){footer .in{flex-direction:row;justify-content:space-between;align-items:center}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hbar">
+    <a href="#top" class="brand">
+      <span class="mark">ST</span>
+      <span><b>Office of Unofficial Measures</b><span class="sub">A thoroughly unserious public resource</span></span>
+    </a>
+    <button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#definition">The unit</a>
+      <a href="#applications">Applications</a>
+      <a href="#method">Methodology</a>
+      <a href="#notice" class="cta">Estimate an S-Ton</a>
+    </nav>
+  </div>
+</header>
+
+<section id="top" class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="label eyebrow">Standards / Informal measurement / No. 002</p>
+      <h1>How much is a<br><em>Shit Ton?</em></h1>
+      <p class="lede">The S-Ton is the working-class unit of informal measurement: a meaningful, clearly-more-than-expected amount that still falls short of <span style="white-space:nowrap">F-Ton</span> territory. By widely accepted convention, one F-Ton equals roughly two to three S-Tons. Noticeable? Definitely. Catastrophic? Not yet.</p>
+      <div class="btns">
+        <a href="#definition" class="btn">Read the definition</a>
+        <button class="btn alt" id="copyBtn" type="button">Copy definition</button>
+      </div>
+    </div>
+    <div class="fig">
+      <p class="label" style="color:var(--muted)">At a glance</p>
+      <svg viewBox="0 0 560 290" role="img" aria-label="An illustrative gauge showing one S-Ton sitting well below one F-Ton">
+        <rect x="1" y="1" width="558" height="288" fill="#f8fafc" stroke="#cbd5e1"/>
+        <path d="M90 210 A190 190 0 0 1 470 210" fill="none" stroke="#cbd5e1" stroke-width="26"/>
+        <path d="M90 210 A190 190 0 0 1 185 45.5" fill="none" stroke="#1e40af" stroke-width="26"/>
+        <line x1="438" y1="104" x2="459" y2="91" stroke="#0f172a" stroke-width="3"/>
+        <text x="420" y="78" fill="#475569" font-size="12" font-weight="700" font-family="Inter,sans-serif">1 F-Ton</text>
+        <line x1="280" y1="210" x2="194" y2="87" stroke="#0f172a" stroke-width="7" stroke-linecap="square"/>
+        <circle cx="280" cy="210" r="13" fill="#0f172a"/>
+        <text x="78" y="247" fill="#475569" font-size="13" font-family="Inter,sans-serif">a little</text>
+        <text x="425" y="247" fill="#475569" font-size="13" font-family="Inter,sans-serif">a lot</text>
+        <text x="280" y="273" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="700" letter-spacing="2" font-family="Inter,sans-serif">CALIBRATION: CONTEXTUAL</text>
+        <text x="280" y="151" text-anchor="middle" fill="#0f172a" font-size="21" font-weight="700" font-family="Inter,sans-serif">1 S-Ton</text>
+      </svg>
+      <p class="cap">Figure 1. The illustrative S-Ton gauge. Meaningful, but with plenty of headroom before the F-Ton mark.</p>
+    </div>
+  </div>
+</section>
+
+<section id="definition" class="block">
+  <div class="wrap split">
+    <div>
+      <p class="label eyebrow">01 / Definition</p>
+      <h2>A lot. Just not <em style="font-style:normal;color:var(--accent)">that</em> much.</h2>
+    </div>
+    <div>
+      <p class="def"><strong>S-Ton</strong> <span style="color:var(--muted)">(noun)</span>: an intentionally non-standard unit used to describe a meaningful, worth-mentioning quantity of something that is nonetheless insufficient to justify escalation to the F-Ton. One F-Ton is equivalent to approximately two to three S-Tons.</p>
+      <dl>
+        <div><dt>Symbol</dt><dd class="mono">S-Ton</dd></div>
+        <div><dt>Conversion factor</dt><dd>1 F-Ton &asymp; 2&ndash;3 S-Tons</dd></div>
+        <div><dt>Metrological status</dt><dd>Unofficial; politely reproducible</dd></div>
+      </dl>
+      <p class="fine">The S-Ton is the appropriate unit when an amount is clearly significant but saying &ldquo;F-Ton&rdquo; would be an overstatement. Like its larger counterpart, it has no agreed reference quantity, calibration procedure, or conversion to SI, and should not be used in engineering, medicine, contracts, or situations where someone will ask for the raw data.</p>
+    </div>
+  </div>
+</section>
+
+<section id="applications" class="block band">
+  <div class="wrap split">
+    <div>
+      <p class="label eyebrow">02 / Applications</p>
+      <h2>Same unit. Different problem.</h2>
+      <p class="lead">Choose what you are trying to quantify. The examples below are illustrative. For comparison, the F-Ton equivalent is shown where relevant.</p>
+    </div>
+    <div>
+      <div class="tabs" role="tablist" aria-label="S-Ton application examples">
+        <button role="tab" aria-selected="true" data-k="work">Work</button>
+        <button role="tab" aria-selected="false" data-k="traffic">Traffic</button>
+        <button role="tab" aria-selected="false" data-k="excuses">Excuses</button>
+      </div>
+      <div class="panel" aria-live="polite">
+        <p class="label" id="pLabel">Example / Work</p>
+        <p class="val" id="pVal">&asymp; 1 S-Ton</p>
+        <p class="txt" id="pTxt">Enough work to cancel lunch plans, but not enough to cancel the weekend. (A cancelled weekend is an F-Ton.)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method" class="block">
+  <div class="wrap split even">
+    <div>
+      <p class="label eyebrow">03 / Methodology</p>
+      <h2 style="max-width:480px">A rigorous process for an unrigorous unit.</h2>
+      <p class="lead" style="max-width:520px">S-Ton measurement follows the established informal protocol: identify the thing, assess the vibe, and decide whether it is meaningful but survivable. If the quantity keeps growing, the observer is expected to upgrade to the F-Ton without further paperwork.</p>
+    </div>
+    <ol>
+      <li><span class="n">01</span><div><h3>Name the quantity</h3><p>Specify what is being measured, unless that would make the conversation less fun.</p></div></li>
+      <li><span class="n">02</span><div><h3>Select the context</h3><p>A &ldquo;ton&rdquo; of effort is not necessarily comparable to a &ldquo;ton&rdquo; of emails. Conveniently.</p></div></li>
+      <li><span class="n">03</span><div><h3>Check the escalation threshold</h3><p>Under roughly one-third of an F-Ton? It is an S-Ton. Report it with a straight face and a slight sigh.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="notice" class="note">
+  <div class="wrap in">
+    <div>
+      <p class="label">A note on use</p>
+      <h2>Do not overstate. Save the F-Ton for when it counts.</h2>
+      <p>The S-Ton is a joke unit, not a NIST measurement standard. NIST has not endorsed, defined, calibrated, or otherwise been dragged into this bit.</p>
+    </div>
+    <a href="#definition">Review definition</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap in">
+    <p><b>Office of Unofficial Measures</b> &middot; S-Ton Feature Series</p>
+    <p>Satire, not a federal agency. Not affiliated with or endorsed by NIST.</p>
+  </div>
+</footer>
+
+<script>
+  var notes = {
+    work:{t:'Work',v:'\u2248 1 S-Ton',x:'Enough work to cancel lunch plans, but not enough to cancel the weekend. (A cancelled weekend is an F-Ton.)'},
+    traffic:{t:'Traffic',v:'A solid S-Ton',x:'Enough traffic to make you late to the meeting, but not enough to justify skipping it entirely.'},
+    excuses:{t:'Excuses',v:'2.5 S-Tons \u2248 1 F-Ton',x:'One S-Ton of excuses gets you out of a dinner. Stack up about two and a half and you have officially reached F-Ton territory.'}
+  };
+  var tabs = document.querySelectorAll('.tabs button');
+  tabs.forEach(function(b){
+    b.addEventListener('click',function(){
+      tabs.forEach(function(o){o.setAttribute('aria-selected','false')});
+      b.setAttribute('aria-selected','true');
+      var n = notes[b.getAttribute('data-k')];
+      document.getElementById('pLabel').textContent = 'Example / ' + n.t;
+      document.getElementById('pVal').textContent = n.v;
+      document.getElementById('pTxt').textContent = n.x;
+    });
+  });
+  var menuBtn = document.getElementById('menuBtn'), nav = document.getElementById('nav');
+  menuBtn.addEventListener('click',function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false')})});
+  var copyBtn = document.getElementById('copyBtn');
+  var defText = 'S-Ton (Shit Ton): an intentionally non-standard unit for a meaningful amount of something that falls short of an F-Ton. 1 F-Ton = roughly 2-3 S-Tons.';
+  copyBtn.addEventListener('click',function(){
+    function done(){copyBtn.textContent='Definition copied';setTimeout(function(){copyBtn.textContent='Copy definition'},1800)}
+    if(navigator.clipboard && navigator.clipboard.writeText){navigator.clipboard.writeText(defText).then(done)}
+    else{var t=document.createElement('textarea');t.value=defText;document.body.appendChild(t);t.select();try{document.execCommand('copy');done()}catch(e){}document.body.removeChild(t)}
+  });
+</script>
+</body>
+</html>
